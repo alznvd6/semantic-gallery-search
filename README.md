@@ -117,3 +117,4 @@ Model comparison is separate from the application and runs in the terminal.
 Configure candidates in `evaluation/models.json`, then run
 `python evaluate.py --device cpu` from the repository root. See
 `evaluation/README.md` for metrics, outputs, and current limitations.
+"" 

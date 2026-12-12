@@ -31,7 +31,8 @@ def cmd_search(args: argparse.Namespace) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(prog="cli.py")
     sub = parser.add_subparsers(dest="command", required=True)
-    p_build = sub.add_parser("build-index", help="Build FAISS index from images")
+    p_build = sub.add_parser(
+        "build-index", help="Build FAISS index from images")
     p_build.set_defaults(func=cmd_build_index)
 
     p_search = sub.add_parser("search", help="Search images by text query")
